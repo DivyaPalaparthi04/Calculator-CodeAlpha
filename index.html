@@ -3,37 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Calculator</title>
+  <title>Personal Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="calculator">
-    <input type="text" id="display" readonly />
-    <div class="buttons">
-      <button onclick="clearDisplay()">C</button>
-      <button onclick="appendValue('/')">/</button>
-      <button onclick="appendValue('*')">*</button>
-      <button onclick="appendValue('-')">-</button>
-
-      <button onclick="appendValue('7')">7</button>
-      <button onclick="appendValue('8')">8</button>
-      <button onclick="appendValue('9')">9</button>
-      <button onclick="appendValue('+')">+</button>
-
-      <button onclick="appendValue('4')">4</button>
-      <button onclick="appendValue('5')">5</button>
-      <button onclick="appendValue('6')">6</button>
-      <button onclick="calculateResult()">=</button>
-
-      <button onclick="appendValue('1')">1</button>
-      <button onclick="appendValue('2')">2</button>
-      <button onclick="appendValue('3')">3</button>
-      <button onclick="appendValue('.')">.</button>
-
-      <button onclick="appendValue('0')" class="zero">0</button>
+  <header class="navbar">
+    <div class="logo">DivyaPortfolio</div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Hi, I'm <span>Palaparthi Divya</span></h1>
+    <p>Web Developer Intern | Building clean and responsive web applications</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate learner and aspiring developer focused on building practical projects
+      using HTML, CSS, JavaScript, and modern programming tools. I enjoy turning ideas into
+      clean, functional interfaces.
+    </p>
+  </section>
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">HTML5</div>
+      <div class="card">CSS3</div>
+      <div class="card">JavaScript</div>
+      <div class="card">Git &amp; GitHub</div>
     </div>
-  </div>
-
-  <script src="script.js"></script>
+  </section>
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card project-card">
+        <h3>Task 1: My Gallery Image</h3>
+        <p>Responsive image gallery showcasing curated visuals with clean layout and styling.</p>
+      </div>
+      <div class="card project-card">
+        <h3>Task 2: Calculator</h3>
+        <p>Interactive calculator built with HTML, CSS, and JavaScript supporting basic arithmetic operations.</p>
+      </div>
+      <div class="card project-card">
+        <h3>Task 3: Personal Portfolio</h3>
+        <p>Personal portfolio website presenting my profile, skills, internship tasks, and contact info.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section contact-box">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+    <p>GitHub: <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/your-username</a></p>
+  </section>
+  <footer class="footer">
+    <p>&copy; 2026 Your Name. All rights reserved.</p>
+  </footer>
 </body>
 </html>
